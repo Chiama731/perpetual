@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(66, 24, 24);
+            color: aliceblue;
+            font-family: Arial, sans-serif;
+        }
+        button{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-left: 20%;
+            padding: 15px 15px;
+            font-size: 20px;
+        }
+        button:hover{
+            background: red;
+            color: antiquewhite;
+        }
+    </style>
+</head>
+<body>
+   <p style="margin: 40px; font-size: 20px;">An API is a set of rules and protocols that enables communication between software systems.
+
+    For example:
+    
+    A weather app requests weather data from a weather server.
+    The server sends the requested data back.
+    The app displays the information to the user.
+    
+    The API acts as the messenger between the client and the server.</p>
+
+    <h2 style="margin-left: 40px;">Example of implementing Api...</h2>
+
+    <h1 style="display: flex; justify-content: space-between; align-items: center; margin-left: 50px;">Random Joke Generator</h1>
+
+    <button onclick="getJoke()">
+      Get Joke
+    </button>
+  
+    <p id="joke"></p>
+  
+    <script src="index.js"></script>
+</body>
+</html>
